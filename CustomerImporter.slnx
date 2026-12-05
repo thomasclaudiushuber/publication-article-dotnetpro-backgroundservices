@@ -1,3 +1,7 @@
 <Solution>
+  <Folder Name="/SampleData/">
+    <File Path="SampleData/customer01.json" />
+    <File Path="SampleData/customer02.json" />
+  </Folder>
   <Project Path="CustomerImporter/CustomerImporter.csproj" />
 </Solution>

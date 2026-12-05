@@ -1,8 +1,8 @@
-using CustomerImporter;
+using CustomerImporter.BackgroundServices;
 
 var builder = Host.CreateApplicationBuilder(args);
 
-builder.Services.AddHostedService<Worker>();
+builder.Services.AddHostedService<CustomerImportBackgroundService>();
 
 var host = builder.Build();
 
